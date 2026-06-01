@@ -1,0 +1,4 @@
+[32mINFO    [0m web_test:base_page.py:17 打开页面:https://www.saucedemo.com
+[32mINFO    [0m web_test:base_page.py:38 输入文本:invalid_user
+[32mINFO    [0m web_test:base_page.py:38 输入文本:invalid_pwd
+[32mINFO    [0m web_test:base_page.py:31 点击元素:('id', 'login-button')

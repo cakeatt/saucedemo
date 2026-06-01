@@ -1,0 +1,6 @@
+[32mINFO    [0m web_test:base_page.py:17 打开页面:https://www.saucedemo.com
+[32mINFO    [0m web_test:base_page.py:38 输入文本:standard_user
+[32mINFO    [0m web_test:base_page.py:38 输入文本:secret_sauce
+[32mINFO    [0m web_test:base_page.py:31 点击元素:('id', 'login-button')
+[31m[1mERROR   [0m web_test:base_page.py:24 元素未找到('class name', 'shopping_cart_badge')
+[32mINFO    [0m web_test:base_page.py:31 点击元素:('xpath', "//button[contains(@id,'add-to-cart')]")

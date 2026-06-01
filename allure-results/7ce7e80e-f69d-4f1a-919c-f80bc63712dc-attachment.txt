@@ -1,0 +1,4 @@
+2026-05-21 17:15:49 - web_test - INFO - 打开页面:https://www.saucedemo.com
+2026-05-21 17:15:49 - web_test - INFO - 输入文本:invalid_user
+2026-05-21 17:15:49 - web_test - INFO - 输入文本:invalid_pwd
+2026-05-21 17:15:50 - web_test - INFO - 点击元素:('id', 'login-button')

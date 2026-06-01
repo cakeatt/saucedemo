@@ -1,0 +1,4 @@
+2026-05-21 17:15:44 - web_test - INFO - 打开页面:https://www.saucedemo.com
+2026-05-21 17:15:44 - web_test - INFO - 输入文本:standard_user
+2026-05-21 17:15:45 - web_test - INFO - 输入文本:secret_sauce
+2026-05-21 17:15:45 - web_test - INFO - 点击元素:('id', 'login-button')

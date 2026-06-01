@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4529","登录->添加商品->购物车->结账->完成","tests","2026-05-21","passed","2026-05-21","TestCheckoutFlow","test_checkout_flow","",""
+"","2059","使用无效账号登录，应显示错误提示","tests","2026-05-21","passed","2026-05-21","TestLogin","test_login","",""
+"","2210","使用有效账号登录，应跳转到商品页","tests","2026-05-21","passed","2026-05-21","TestLogin","test_login","",""
+"","11676","登录后添加商品到购物车，角标应增加","tests","2026-05-21","passed","2026-05-21","TestAddToCart","test_add_to_cart","",""
